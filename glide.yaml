@@ -4,6 +4,8 @@ import:
   subpackages:
   - github
 - package: golang.org/x/oauth2
+- package: golang.org/x/net
+  version: 74dc4d7220e7acc4e100824340f3e66577424772
 - package: k8s.io/client-go
   version: ~2.0.0
   subpackages:
