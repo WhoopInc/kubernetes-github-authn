@@ -1,5 +1,5 @@
-hash: 6f6f645db3a4423c4835188db4ff1a4c8ca43c2a7a1e0a0b651706938c85a54d
-updated: 2017-04-06T10:31:09.042561872+08:00
+hash: 9435b824bb09858c1dddb6d7a077e4faa600da575c66a1bb47267f05e953ef17
+updated: 2026-12-09T16:31:31.09996Z
 imports:
 - name: github.com/davecgh/go-spew
   version: 5215b55f46b2b919f50a1df0eaa5886afe4e3b3d
@@ -65,13 +65,13 @@ imports:
   subpackages:
   - codec
 - name: golang.org/x/net
-  version: e90d6d0afc4c315a0d87a568ae68577cc15149a0
+  version: 74dc4d7220e7acc4e100824340f3e66577424772
   subpackages:
   - context
+  - http/httpguts
   - http2
   - http2/hpack
   - idna
-  - lex/httplex
 - name: golang.org/x/oauth2
   version: 7fdf09982454086d5570c7db3e11f360194830ca
   subpackages:
